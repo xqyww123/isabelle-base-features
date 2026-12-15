@@ -1,0 +1,5 @@
+# Every path conditional_function_code changes, relative to the Isabelle tree.
+src/HOL/String.thy
+src/HOL/Tools/conditional_function_code.ML
+src/Pure/Isar/code.ML
+src/Tools/Code/code_thingol.ML

@@ -1,0 +1,4 @@
+# The sessions to build before releasing conditional_function_code.
+Pure
+HOL
+Conditional_Function_Code_Test

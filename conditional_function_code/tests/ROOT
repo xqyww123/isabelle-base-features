@@ -1,0 +1,16 @@
+(* The tests of conditional_function_code: build them in a tree with the feature, with an extra
+   "-d" for this directory. *)
+
+session Conditional_Function_Code_Test = HOL +
+  description "
+    Default code equations with conditions: what is derived, what stays as in stock Isabelle, and
+    how the derived equations evaluate.
+  "
+  sessions
+    "HOL-Library"
+  theories
+    Derived
+    Declined
+    Targets
+    Evaluators
+    Target_Nat

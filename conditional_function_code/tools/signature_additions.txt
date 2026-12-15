@@ -1,0 +1,5 @@
+# Every signature entry conditional_function_code adds to an .ML file, as `<path> <SIGNATURE NAME> <keyword> <name>`.
+src/HOL/Tools/conditional_function_code.ML CONDITIONAL_FUNCTION_CODE datatype result
+src/HOL/Tools/conditional_function_code.ML CONDITIONAL_FUNCTION_CODE val derive
+src/HOL/Tools/conditional_function_code.ML CONDITIONAL_FUNCTION_CODE val prep_default_eqns
+src/Pure/Isar/code.ML CODE val set_prep_default_eqns
