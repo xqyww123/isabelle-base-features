@@ -1,0 +1,6 @@
+(* The tests of conditional_pat_completeness: build them with an extra "-d" for this directory, on the
+   patched tree only. *)
+
+session Conditional_Pat_Completeness_Test = HOL +
+  theories
+    Conditional_Pat_Completeness_Test

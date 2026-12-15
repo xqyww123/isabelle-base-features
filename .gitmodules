@@ -8,3 +8,23 @@
 	path = worktrees/Isabelle2026-fast_abbrev_printing-stock
 	url = https://github.com/xqyww123/isabelle-patched.git
 	ignore = all
+[submodule "worktrees/Isabelle2026-conditional_function_code"]
+	path = worktrees/Isabelle2026-conditional_function_code
+	url = https://github.com/xqyww123/isabelle-patched.git
+	branch = Isabelle2026/conditional_function_code
+	base = Isabelle2026/pristine
+	ignore = all
+[submodule "worktrees/Isabelle2026-conditional_function_code-stock"]
+	path = worktrees/Isabelle2026-conditional_function_code-stock
+	url = https://github.com/xqyww123/isabelle-patched.git
+	ignore = all
+[submodule "worktrees/Isabelle2026-conditional_pat_completeness"]
+	path = worktrees/Isabelle2026-conditional_pat_completeness
+	url = https://github.com/xqyww123/isabelle-patched.git
+	branch = Isabelle2026/conditional_pat_completeness
+	base = Isabelle2026/pristine
+	ignore = all
+[submodule "worktrees/Isabelle2026-conditional_pat_completeness-stock"]
+	path = worktrees/Isabelle2026-conditional_pat_completeness-stock
+	url = https://github.com/xqyww123/isabelle-patched.git
+	ignore = all

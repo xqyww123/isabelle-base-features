@@ -1,0 +1,3 @@
+# The sessions to build before releasing conditional_pat_completeness.
+HOL
+Conditional_Pat_Completeness_Test

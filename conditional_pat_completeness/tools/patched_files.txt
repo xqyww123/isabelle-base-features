@@ -1,0 +1,2 @@
+# Every path conditional_pat_completeness changes, relative to the Isabelle tree (make-patches gate (f)).
+src/HOL/Tools/Function/pat_completeness.ML
