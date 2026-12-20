@@ -1,0 +1,2 @@
+src/Pure/Isar/typedecl.ML TYPEDECL val shadow_type_parameters
+src/Pure/Syntax/syntax_phases.ML SYNTAX_PHASES val put_type_parameter_renaming

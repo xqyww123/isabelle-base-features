@@ -1,0 +1,5 @@
+session Type_Parameter_Shadowing_Test = HOL +
+  theories
+    Type_Parameter_Shadowing_Test
+    Type_Parameter_Syntax_Test
+    Type_Parameter_Targets_Test

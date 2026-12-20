@@ -28,3 +28,13 @@
 	path = worktrees/Isabelle2026-conditional_pat_completeness-stock
 	url = https://github.com/xqyww123/isabelle-patched.git
 	ignore = all
+[submodule "worktrees/Isabelle2026-type_parameter_shadowing"]
+	path = worktrees/Isabelle2026-type_parameter_shadowing
+	url = https://github.com/xqyww123/isabelle-patched.git
+	branch = Isabelle2026/type_parameter_shadowing
+	base = Isabelle2026/pristine
+	ignore = all
+[submodule "worktrees/Isabelle2026-type_parameter_shadowing-stock"]
+	path = worktrees/Isabelle2026-type_parameter_shadowing-stock
+	url = https://github.com/xqyww123/isabelle-patched.git
+	ignore = all
