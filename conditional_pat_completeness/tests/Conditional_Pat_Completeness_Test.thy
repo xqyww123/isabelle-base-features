@@ -104,6 +104,23 @@ val _ = \<^assert> (fails \<^context>
     (\<And>n. x = n + 1 \<Longrightarrow> Q y) \<Longrightarrow> Q y\<close>);
 \<close>
 
+text \<open>Splitting on the thesis permits an unconditional proof, but not its generalisation.\<close>
+
+ML \<open>
+val _ = \<^assert> (fails \<^context>
+  \<^prop>\<open>\<And>P::bool. (False \<Longrightarrow> P = True \<Longrightarrow> P) \<Longrightarrow> (P = False \<Longrightarrow> P) \<Longrightarrow> P\<close>);
+val _ = \<^assert> (leaves \<^context>
+  \<^prop>\<open>\<And>P::bool. (P = True \<Longrightarrow> P) \<Longrightarrow> (P = False \<Longrightarrow> P) \<Longrightarrow> P\<close> []);
+\<close>
+
+text \<open>Eta-equivalent discriminators and conclusions\<close>
+
+lemma
+  "(g f = True \<Longrightarrow> P) \<Longrightarrow> (g (\<lambda>n. f n) = False \<Longrightarrow> P) \<Longrightarrow> P"
+  "(x = True \<Longrightarrow> g f) \<Longrightarrow> (x = False \<Longrightarrow> g (\<lambda>n. f n)) \<Longrightarrow> g f"
+  for f :: "nat \<Rightarrow> nat" and g :: "(nat \<Rightarrow> nat) \<Rightarrow> bool"
+  by (pat_completeness)+
+
 text \<open>a conclusion that is not a variable\<close>
 
 lemma
