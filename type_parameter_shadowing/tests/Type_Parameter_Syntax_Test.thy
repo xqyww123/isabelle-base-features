@@ -82,7 +82,8 @@ val candidate = rename "'a";
 val _ = \<^assert> (candidate = "'b_");
 val (a, raw_sort) = dest_TFree (Syntax.parse_typ (reading ctxt) original);
 val _ = \<^assert> (a = rename "'a" andalso a <> "'a");
-val _ = \<^assert> (not (null (#1 (Term_Position.decode_positionS raw_sort))));
+val _ = \<^assert>
+  (exists (Position.is_reported_range o #pos) (#1 (Term_Position.decode_positionS raw_sort)));
 val _ = \<^assert> (dest_TFree (Syntax.parse_typ ctxt original) = ("'a", raw_sort));
 val _ = \<^assert> (Syntax.parse_typ (reading ctxt) "?'a" = Syntax.parse_typ ctxt "?'a");
 val outer = TFree ("'a", \<^sort>\<open>order\<close>);
@@ -98,6 +99,48 @@ fun check_reserved input =
   in () end;
 val _ = List.app check_reserved ["'b_", "'a'b_", src, encoded, term_encoded];
 \<close>
+
+end
+
+section \<open>Type text embedded in the declaration and read by a translation\<close>
+
+syntax "_embedded_type" :: "cartouche_position \<Rightarrow> type" ("EMBEDDED _")
+parse_translation \<open>
+  let
+    val content =
+      Symbol_Pos.content o Symbol_Pos.cartouche_content o Symbol_Pos.explode0;
+    fun embedded_type ctxt [Const (\<^syntax_const>\<open>_constrain\<close>, _) $ Free (s, _) $ _] =
+          Syntax_Phases.term_of_typ ctxt (Syntax.read_typ ctxt (content s))
+      | embedded_type _ ts = raise TERM ("embedded_type", ts);
+  in [(\<^syntax_const>\<open>_embedded_type\<close>, embedded_type)] end
+\<close>
+
+context fixes x :: "'a::order" begin
+
+type_synonym 'a with_list = "'a \<times> EMBEDDED \<open>'a list\<close>"
+
+ML \<open>val _ = \<^assert> (\<^typ>\<open>nat with_list\<close> = \<^typ>\<open>nat \<times> nat list\<close>);\<close>
+
+end
+
+section \<open>A syntax constant spelled like an internal type variable\<close>
+
+syntax "'b_" :: "type" ("NatAlias")
+translations (type) "NatAlias" => (type) "nat"
+
+context fixes x :: "'a::order" begin
+
+syntax "" :: "tid \<Rightarrow> type" ("RawT _")
+type_synonym 'a raw_copy' = "RawT 'a"
+
+ML \<open>
+val _ = \<^assert> (\<^typ>\<open>NatAlias\<close> = \<^typ>\<open>nat\<close>);
+val _ = \<^assert> (\<^typ>\<open>bool raw_copy'\<close> = \<^typ>\<open>bool\<close>);
+\<close>
+
+type_synonym 'a pair_copy = "'a \<times> 'a"
+
+ML \<open>val _ = \<^assert> (\<^typ>\<open>bool pair_copy\<close> = \<^typ>\<open>bool \<times> bool\<close>);\<close>
 
 end
 

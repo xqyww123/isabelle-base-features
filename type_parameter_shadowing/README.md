@@ -33,6 +33,10 @@ when no parameter shadows a fixed variable.
 A translation that introduces its own internal type variable independently of the input must reserve
 its name in the context first, for example with `Variable.declare_names`.
 
+Type text that a translation reads in the context it is given belongs to the declaration, so a
+parameter is renamed there too. To keep a stored type independent of the declaration, read it
+beforehand, for example when the translation is installed.
+
 ## Tests
 
 Build `Type_Parameter_Shadowing_Test` with `-d tests` using the patched Isabelle.
