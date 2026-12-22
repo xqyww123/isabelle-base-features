@@ -1,6 +1,6 @@
 feature: Isabelle2026/fast_abbrev_printing
-release_tag: Isabelle2026/fast_abbrev_printing/2
-commit: 135d64fc71c6e89765fadd504f55b0bc2c5eb90a
-base_tag: Isabelle2026/bicompose_rename_fix/2
-base_commit: 915ed765e79cb30c0803fd786e852271d168b042
+release_tag: Isabelle2026/fast_abbrev_printing/3
+commit: 4b0023202a1cc0d499b754f0a8ff838c4dd62761
+base_tag: Isabelle2026/dynamic_dispatcher/2
+base_commit: 1e06ece1b1754d21fe3693c8b5337e718e6eb8c5
 build_string_prefix: Isabelle2026
