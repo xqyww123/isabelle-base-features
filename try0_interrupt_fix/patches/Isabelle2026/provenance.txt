@@ -1,0 +1,6 @@
+feature: Isabelle2026/try0_interrupt_fix
+release_tag: Isabelle2026/try0_interrupt_fix/1
+commit: ea3cac220ab7806954c472f268d45ac9c5d709c7
+base_tag: Isabelle2026/pristine/096842708b28
+base_commit: 7d475f7eb114856c35fe83f89d86afa97317f239
+build_string_prefix: Isabelle2026
