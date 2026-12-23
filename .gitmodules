@@ -38,3 +38,23 @@
 	path = worktrees/Isabelle2026-type_parameter_shadowing-stock
 	url = https://github.com/xqyww123/isabelle-patched.git
 	ignore = all
+[submodule "worktrees/Isabelle2026-bash_process_kill_on_close"]
+	path = worktrees/Isabelle2026-bash_process_kill_on_close
+	url = https://github.com/xqyww123/isabelle-patched.git
+	branch = Isabelle2026/bash_process_kill_on_close
+	base = Isabelle2026/pristine
+	ignore = all
+[submodule "worktrees/Isabelle2026-bash_process_kill_on_close-stock"]
+	path = worktrees/Isabelle2026-bash_process_kill_on_close-stock
+	url = https://github.com/xqyww123/isabelle-patched.git
+	ignore = all
+[submodule "worktrees/Isabelle2026-try0_interrupt_fix"]
+	path = worktrees/Isabelle2026-try0_interrupt_fix
+	url = https://github.com/xqyww123/isabelle-patched.git
+	branch = Isabelle2026/try0_interrupt_fix
+	base = Isabelle2026/pristine
+	ignore = all
+[submodule "worktrees/Isabelle2026-try0_interrupt_fix-stock"]
+	path = worktrees/Isabelle2026-try0_interrupt_fix-stock
+	url = https://github.com/xqyww123/isabelle-patched.git
+	ignore = all
