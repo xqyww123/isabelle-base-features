@@ -1,0 +1,3 @@
+session Kill_On_Close_Test = HOL +
+  theories
+    Kill_On_Close_Test

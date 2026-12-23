@@ -1,0 +1,3 @@
+Pure
+HOL
+Kill_On_Close_Test
