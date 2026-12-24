@@ -30,6 +30,13 @@ It is required:
 - before several Isabelle processes are started at once: each of them would compile;
 - for Isabelle-MCP up to 0.7.1, whose launch fails while the jar is stale (fixed in 0.7.2).
 
+On Windows, end every running Isabelle program before you install or remove the package. While one
+runs (measured with `isabelle server`), the compile cannot replace the jar: `isabelle scala_build`
+and every other `isabelle` command that runs Isabelle/Scala compile and then fail with
+`*** I/O error: <tree>\lib\classes\isabelle.jar: The process cannot access the file because it is
+being used by another process`, `isabelle server -x` included, so a server that is still running
+has to be ended as a process.
+
 Another package's install script may do the compile inside `conda install`, which then prints
 nothing for that time.
 
