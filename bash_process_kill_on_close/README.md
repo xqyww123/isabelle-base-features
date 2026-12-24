@@ -28,7 +28,7 @@ It is required:
   image (run it right after the install): until then their `isabelle` commands fail with
   `*** I/O error: <tree>/lib/classes/isabelle.jar`;
 - before several Isabelle processes are started at once: each of them would compile;
-- for Isabelle-MCP up to 0.7.1, whose launch fails while the jar is stale (fixed in <ISABELLE-MCP VERSION>).
+- for Isabelle-MCP up to 0.7.1, whose launch fails while the jar is stale (fixed in 0.7.2).
 
 Another package's install script may do the compile inside `conda install`, which then prints
 nothing for that time.
