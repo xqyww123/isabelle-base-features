@@ -1,0 +1,6 @@
+feature: Isabelle2026/bash_process_kill_on_close
+release_tag: Isabelle2026/bash_process_kill_on_close/1
+commit: 375139424a33234251b2eb93d4788fb41219b440
+base_tag: Isabelle2026/pristine/096842708b28
+base_commit: 7d475f7eb114856c35fe83f89d86afa97317f239
+build_string_prefix: Isabelle2026
